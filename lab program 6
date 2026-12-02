@@ -1,0 +1,12 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int a = 5, b = 3 , temp;
+    temp = a;
+    a = b;
+    b = temp;
+    printf("swap the number = %d %d",a,b);
+    return 0;
+}
